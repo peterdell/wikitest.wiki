@@ -30,8 +30,6 @@ Afair, XTB had been created by Thorsten Karwoth. He is also the author of Atari 
 * http://www.stcarchiv.de/hc1988/05/turbo-basics-autostart ; Atari XL/XE: Turbo-Basics Autostart
 * http://www.stcarchiv.de/hc1988/07/karriere-als-programmierer ; Karriere als Programmierer: Porsche, Prunk und blaue Scheine
 
-[[images/Frank_Ostrowski_4.jpg]]
-[[/images/test/Frank_Ostrowski_1.jpg]]
 [[/images/Turbo-BASIC XL/Frank_Ostrowski_4.jpg]]
 
 
