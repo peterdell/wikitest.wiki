@@ -1,4 +1,4 @@
 Sidebar
 * [[Home]]
-  * [[Languages]]
+  * [[Languages]] Test
     * [[Turbo‐BASIC XL]]
