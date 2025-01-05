@@ -32,4 +32,6 @@ Afair, XTB had been created by Thorsten Karwoth. He is also the author of Atari 
 
 [[images/Frank_Ostrowski_4.jpg]]
 [[/images/test/Frank_Ostrowski_1.jpg]]
+[[/images/TurboBASIC-XL/Frank_Ostrowski_1.jpg]]
+
 
